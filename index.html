@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-card">
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Ketik nama kota...">
+            <button id="searchBtn">Cek</button>
+        </div>
+        
+        <div id="weatherResult">
+            <img id="weatherIcon" src="https://openweathermap.org/img/wn/01d@4x.png" alt="weather icon">
+            <h2 id="cityName">Halo!</h2>
+            <div id="temp">--°C</div>
+            <p id="desc">Masukkan nama kota untuk melihat cuaca</p>
+            
+            <div class="details">
+                <div class="col">
+                    <p id="humidity">--%</p>
+                    <p>Kelembapan</p>
+                </div>
+                <div class="col">
+                    <p id="wind">-- km/h</p>
+                    <p>Kecepatan Angin</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
